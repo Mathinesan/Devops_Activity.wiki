@@ -53,12 +53,19 @@ Convert Web application to Docker Image by using Dockerfile:
 # Download one webpage from freecss.com
 # Commands used for unzip the file:
 unzip deni.zip
+
 rm -rf deni.zip
+
 cd html/
+
 cd ..
+
 cp -rf ./html/* .
+
 rm -rf html/
+
 In Docker file
+
 From httpd
 COPY . /usr/local/apache/htdocs
 # create docker image by this Command:
